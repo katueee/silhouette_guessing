@@ -1,0 +1,68 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 20px;
+  padding: 8px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  position: relative;
+}
+
+.card:active:not(.disabled) {
+  transform: scale(0.95);
+}
+
+.color {
+  background: #fff;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.color:active:not(.disabled) {
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.silhouette {
+  background: #f0e6d6;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #555;
+  margin-top: 2px;
+}
+
+.correct {
+  animation: popCorrect 0.4s ease;
+  box-shadow: 0 0 0 4px #4CAF50, 0 3px 12px rgba(76, 175, 80, 0.3);
+}
+
+.wrong {
+  animation: shake 0.4s ease;
+  box-shadow: 0 0 0 4px #ff7043;
+}
+
+.disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+@keyframes popCorrect {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}

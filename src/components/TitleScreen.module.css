@@ -1,0 +1,115 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  padding: 24px 16px;
+  gap: 16px;
+}
+
+.decoRow {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.decoAnimal {
+  width: 72px;
+  height: 72px;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+.decoAnimal:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.decoAnimal:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.title {
+  font-size: 42px;
+  font-weight: 900;
+  color: #FF6B8A;
+  text-align: center;
+  line-height: 1.2;
+  text-shadow: 2px 2px 0 #FFE0E8;
+  margin: 8px 0;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #888;
+  font-weight: 600;
+}
+
+.startButton {
+  width: 220px;
+  padding: 18px 0;
+  font-size: 26px;
+  font-weight: 800;
+  color: #fff;
+  background: linear-gradient(135deg, #FF6B8A, #FF8E53);
+  border: none;
+  border-radius: 50px;
+  box-shadow: 0 6px 20px rgba(255, 107, 138, 0.4);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+  margin: 8px 0;
+}
+
+.startButton:active {
+  transform: scale(0.96);
+}
+
+.settings {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.difficultyToggle {
+  display: flex;
+  gap: 0;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.diffBtn {
+  padding: 10px 24px;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  background: #f0f0f0;
+  color: #888;
+  transition: all 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.diffBtn.active {
+  background: #FFD54F;
+  color: #5D4037;
+}
+
+.soundBtn {
+  padding: 8px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  border: 2px solid #e0e0e0;
+  border-radius: 25px;
+  background: #fff;
+  color: #666;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
